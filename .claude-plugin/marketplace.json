@@ -1,0 +1,15 @@
+{
+  "name": "aicol-leadership",
+  "description": "AICOL (AI Community of Leaders) leadership skills, installed directly from this repository.",
+  "owner": {
+    "name": "AICOL: AI Community of Leaders",
+    "url": "https://aicol.org"
+  },
+  "plugins": [
+    {
+      "name": "ai-leadership-skills",
+      "source": "./",
+      "description": "Twelve leadership skills and a setup skill for board papers, decision memos, strategy, OKRs, quarterly reviews, organisation design, change communication and AI adoption."
+    }
+  ]
+}

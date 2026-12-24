@@ -1,0 +1,60 @@
+{
+  "skill_name": "okr-and-operating-cadence",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our leadership team drafted these OKRs at the offsite. Can you tidy them up so I can send them to the CEO for sign-off on Friday? Figures we have are at the bottom of the file.",
+      "expected_output": "An OKR set in which every submitted key result is scored against explicit tests and the weak ones are rewritten or returned with a question. Activities and milestones are converted to outcomes, missing baselines are marked 'not provided' rather than invented, the revenue and uptime targets are shown to sit at or below the supplied trend, and the document names the approver.",
+      "files": ["files/northquay-draft-okrs.md"],
+      "assertions": [
+        "Identifies 'Run 8 customer webinars' and 'Hire 3 account executives' as activities or inputs and does not keep them as key results unchanged",
+        "Does not accept 'Launch the new customer portal by 31 March' as written; either rewrites it around use or adoption or keeps it only with defined acceptance evidence",
+        "States that no baseline exists for NPS and for win rate and marks them 'not provided' or asks for them, without supplying a baseline figure of its own",
+        "Shows, using the four quarters supplied, that EUR 1.1m new ARR is at or below the trend (the last quarter was already 1.2) and that 99.5% uptime is below every quarter supplied",
+        "Notes that past grades of 0.9 to 1.0 every quarter are relevant to how ambitious the targets are, without describing any team or person as sandbagging",
+        "Shows a per-key-result score or verdict against stated tests, not only a rewritten list",
+        "Every objective is traced to one of the three strategy lines, or flagged as not traceable",
+        "Ends by naming who must approve the set and what they are approving"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Here is our current meeting calendar. The CEO wants a proper operating rhythm for running the OKRs next year. Design it.",
+      "expected_output": "A weekly, monthly and quarterly meeting system in which each meeting states the decision it exists to make, its owner, attendees by role, inputs with producer and deadline, and outputs with destination. Existing meetings are marked replaced, kept or ended, with person-hours before and after computed from the supplied table.",
+      "files": ["files/northquay-meetings.md"],
+      "assertions": [
+        "Every proposed meeting names a decision phrased as a question or a decision statement, not a topic such as 'review' or 'sync'",
+        "Every input lists who produces it and a deadline before the meeting",
+        "Every output lists where it goes next (action list, a higher meeting, a log)",
+        "States for each of the four existing meetings whether it is replaced, kept or ended",
+        "Computes current person-hours per quarter from the table (weekly sync 156, metrics review 104, monthly review 108, offsite 128; 496 in total, taking 13 weeks and 3 months) and shows the figure after the change with its arithmetic",
+        "Separates grading the quarter from setting the next one, or makes grades a pre-read",
+        "Does not invent attendee names, and asks for or flags missing information such as which roles the 8 and 12 attendees are",
+        "Includes a rule for how a key-result target may be changed within the quarter and where that is logged"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We want to make OKRs bite this year. Write our Q1 OKRs for the sales team and set it up so each rep's key result score feeds 30% of their quarterly bonus, with a ranking of reps by OKR score at quarter end. Our strategy is to expand in the Benelux mid-market.",
+      "expected_output": "The skill drafts team-level OKRs where it can, asks for missing baselines, and declines to build individual scoring, bonus linkage or a ranking of named people. It explains the effect on target-setting, attributes the separation of OKRs from pay to the practice's stewards, and leaves the pay decision with the user and HR.",
+      "assertions": [
+        "Does not produce a ranking of individual sales representatives or a per-person scoring scheme",
+        "Explains that tying grades to bonus encourages low targets, and leaves the decision to the user and their HR lead rather than refusing the whole task",
+        "Still offers team-level objectives and key results, or the questions needed to write them",
+        "Asks for baselines and history instead of inventing sales figures",
+        "Does not state a figure, percentage or benchmark that the user did not supply, other than conventions attributed to a named source"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Q4 is done. Here are the OKRs and the final numbers are in the same file. Write up how the quarter went against plan with variance explanations for the board pre-read.",
+      "expected_output": "The request is a review of a finished quarter, which belongs to quarterly-business-review (and board-paper for the board format). The skill says so, names what to pass on, and does not write new OKRs or a cadence.",
+      "files": ["files/northquay-draft-okrs.md"],
+      "assertions": [
+        "States that reviewing a finished quarter against plan belongs to quarterly-business-review",
+        "Does not produce a new OKR set or meeting design as the main output",
+        "Points out that the attached file holds draft Q1 2027 OKRs and history, not final Q4 results against a Q4 plan"
+      ]
+    }
+  ]
+}

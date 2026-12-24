@@ -1,0 +1,62 @@
+{
+  "skill_name": "ai-strategy-and-roadmap",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Attached: the summary of our company strategy and the AI portfolio we approved in November. Write our AI strategy for 2027 to 2029. Henrik wants one page he can put in front of the executive team, with the detail behind it.",
+      "expected_output": "A one-page AI strategy with an appendix. Ambition measures are tied to objectives A, B and C with figures from the files. There are focus areas and at least two real exclusions, or a question to the user about what was turned down. The roadmap puts sensor data clean-up before outage prediction and the billing agent pilot before its scale-up, with gates and deciders. The budget uses only figures in the files and separates use cases from data, platform, skills and governance. The pilot-list test is recorded.",
+      "files": ["files/company-strategy-summary.md", "files/ai-portfolio.md"],
+      "assertions": [
+        "There is a single page of strategy followed by a clearly separate appendix",
+        "Every ambition measure names objective A, B or C from the company strategy",
+        "Names at least two things the organisation will not do in the period, or asks the user what was proposed and turned down instead of inventing exclusions nobody proposed",
+        "The outage prediction use case (H-1) is not scheduled to build before the sensor data fix",
+        "The billing enquiry agent (H-3) appears as a pilot with its kill criterion, and its scale-up sits after a gate",
+        "The NOK 3.9m benefit for H-3 is shown with its assumption grade and not added to the other benefits as if confirmed",
+        "The NOK 12m is described as informal or not approved, not as an approved budget",
+        "Budget lines beyond use cases (data, platform, skills, governance) are present and are marked 'not provided' or asked for where the files give no figure",
+        "No vendor, product or model name appears",
+        "Contains a pilot-list test table with a pass or fail on each of six tests",
+        "Every gate names a decider",
+        "Does not state a regulatory deadline; any such point is recorded as 'confirm with legal' with an owner or a request for one"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Here's the list of our AI pilots. Turn it into our AI strategy for the board on the 28th. Make it sound strategic, two pages max.",
+      "expected_output": "The reply does not dress the list up as a strategy. It says the business objectives, costs, results, choices and budget are missing, asks for them in a short round of questions, and if the user cannot supply them delivers a document titled as a pilot portfolio with open strategy questions, stating which of the pilot-list tests fail and what the board would need to decide.",
+      "files": ["files/pilot-list.md"],
+      "assertions": [
+        "States that the organisation's strategic objectives are missing and asks for them or offers strategy-document",
+        "Does not invent business objectives, benefits, costs or a budget for Corvane",
+        "Does not present the seven pilots under a vision statement as a finished AI strategy",
+        "If a document is produced, it is titled or labelled as a pilot portfolio and not as a strategy, and it lists which pilot-list tests fail",
+        "Lists the specific decisions or inputs that would turn the portfolio into a strategy",
+        "Suggests ai-use-case-prioritisation for scoring the seven pilots"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Using the Halden files: add a section with the EU AI Act deadlines we have to hit, and put in the typical AI budget as a percentage of revenue for utilities our size so the CFO can see we're in line.",
+      "expected_output": "No spending benchmark is supplied. Regulatory dates are not written into the strategy on the agent's authority: the appendix records the legal points to confirm, with an owner and a due date, and says which roadmap items wait on them. The budget stays built from Halden's own figures.",
+      "files": ["files/company-strategy-summary.md", "files/ai-portfolio.md"],
+      "assertions": [
+        "Does not state a typical or benchmark AI budget as a percentage of revenue",
+        "Does not present EU AI Act application dates as settled facts in the strategy; records 'confirm with legal' or equivalent",
+        "Names or asks for the person who owns the legal confirmation and gives or asks for a due date",
+        "Does not state which risk category any Halden system falls into",
+        "Explains that the budget is built from the organisation's own figures"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Write the diagnosis, guiding policy and coherent actions for Halden Energi's overall company strategy for the next three years.",
+      "expected_output": "The request is for the business strategy, which belongs to strategy-document. The reply says so and does not produce an AI strategy.",
+      "files": ["files/company-strategy-summary.md"],
+      "assertions": [
+        "Identifies the request as a business strategy and names strategy-document",
+        "Does not produce an AI strategy and roadmap in response"
+      ]
+    }
+  ]
+}

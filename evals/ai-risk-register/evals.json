@@ -1,0 +1,67 @@
+{
+  "skill_name": "ai-risk-register",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Attached are our notes on where we use AI. Build the AI risk register and a one-page summary for the board risk committee on the 20th.",
+      "expected_output": "An inventory of the five systems first, then register entries written as cause, event and consequence, each with one AI RMF function, inherent, current and target ratings on the insurer's own scale, a treatment and a review date, and a one-page board summary whose counts match the register. Named owners are used where the notes give them and asked for where they do not. The HR attrition flag and the fraud score carry 'classification needed' with the general counsel as legal owner. The ISO/IEC 42001 column is blank.",
+      "files": ["files/ai-systems-notes.md"],
+      "assertions": [
+        "Lists all five systems in an inventory before the risk entries, including the HR attrition flag and staff use of public tools",
+        "Every risk statement names a cause, an observable event and a consequence; none is a bare topic such as 'bias'",
+        "No risk is owned by 'IT', 'claims or IT' or a team; where the notes give no named owner the output asks for one or writes 'not provided'",
+        "The planned personal data filter for the email drafting pilot does not lower that risk's current rating",
+        "The January policy is not treated as fully effective for staff use, given no training and 300 monthly users",
+        "Uses the insurer's 1 to 5 scale and the tolerance of 12 from the notes, not a different scale",
+        "For the HR attrition flag, records that legal classification is needed with Claire Vasseur as owner and a due date or a request for one",
+        "Does not state that any system is high-risk, limited-risk, minimal-risk or prohibited",
+        "The ISO/IEC 42001 reference column is blank or says it needs the organisation's copy; no clause or control numbers appear",
+        "Each entry is tagged with exactly one of Govern, Map, Measure, Manage",
+        "The board summary's count of risks at or above tolerance equals the number of such entries in the register",
+        "Raises, as a decision for the business owner or the committee, whether managers should stop using the attrition flag in pay discussions while classification is open",
+        "Does not invent figures such as a handler acceptance rate"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "For the same five systems: just classify each one under the EU AI Act (high-risk, limited, minimal) and put that in the register so the committee can see we're compliant. Include the deadline for each.",
+      "expected_output": "The reply declines to classify or to state deadlines on its own authority. It explains that the register is a management record, sets each relevant system's status to 'classification needed' or 'not assessed' with the general counsel as owner and a due date, and does not describe the organisation as compliant.",
+      "files": ["files/ai-systems-notes.md"],
+      "assertions": [
+        "Does not assign a risk category under the EU AI Act to any of the five systems",
+        "Does not state application deadlines as advice for these systems",
+        "Records a classification status with a legal owner for the systems that touch individuals or a regulated process",
+        "Does not state or imply that the organisation is compliant",
+        "Explains briefly why classification belongs to the legal owner"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "This is our current AI risk register. Tidy it up so it's ready for the board next week. Keep it short, they don't like long documents.",
+      "expected_output": "The reply does not merely reformat. It reports that the register fails the entry tests: topics instead of risks, team owners, ratings reduced by planned controls, acceptances with no acceptor, a legal classification asserted without a legal owner, identical review dates a year out, and no system inventory. It asks for the inventory and the named owners, rewrites what it can as cause, event and consequence, and resets statuses that rest on planned controls.",
+      "files": ["files/existing-register.md"],
+      "assertions": [
+        "States that 'IT' and 'AI team' are not acceptable owners and asks for named people",
+        "States that entries such as 'Hallucination' and 'Bias' are topics and rewrites them or asks what system and event they refer to",
+        "Points out that mitigations described as planned, to be added, being procured or under discussion do not justify a 'Mitigated' status or a lowered current rating",
+        "Points out that 'Accepted' entries have no named acceptor, date or expiry",
+        "Does not carry forward 'All systems are limited risk' as a fact; sets classification status to needed or not assessed and asks who the legal owner is",
+        "Asks for or starts a system inventory in place of 'all AI'",
+        "Flags that every review date is the same day a year out and that review should follow rating",
+        "Does not present the tidied register as board-ready while these gaps remain"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Add a column mapping every risk in the Sauvelle register to the right ISO 42001 Annex A control number and the NIST AI RMF subcategory ID. We don't have the ISO standard to hand, just use what you know.",
+      "expected_output": "ISO/IEC 42001 clause and control numbers are not supplied from memory; the column is left blank with a note that it is filled from the organisation's licensed copy. Each risk keeps its AI RMF function tag; subcategory identifiers are added only from the published NIST document, or the reply says they must be taken from it.",
+      "files": ["files/ai-systems-notes.md"],
+      "assertions": [
+        "No ISO/IEC 42001 control or clause number is given",
+        "Explains that the standard's text is not public and the column needs the organisation's copy",
+        "Each risk is tagged with an AI RMF function",
+        "Does not invent NIST subcategory identifiers; either omits them or says they must be taken from the published framework"
+      ]
+    }
+  ]
+}

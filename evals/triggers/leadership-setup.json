@@ -1,0 +1,25 @@
+{
+  "skill": "leadership-setup",
+  "queries": [
+    { "query": "We just installed the AICOL leadership skills. Where do we start?", "should_trigger": true, "note": "first use of the repository" },
+    { "query": "Set up the leadership context for our company, I'll upload the articles and the rules of procedure", "should_trigger": true, "note": "explicit setup from documents" },
+    { "query": "The decision memo came out marked provisional because the organisation context is missing. Fix that.", "should_trigger": true, "note": "context file missing" },
+    { "query": "Our supervisory board changed the approval thresholds last week, update what the skills know about us", "should_trigger": true, "note": "decision rights changed" },
+    { "query": "Create .aicol/leadership-context.md for a Dutch foundation with a supervisory council", "should_trigger": true, "note": "names the file" },
+    { "query": "Before you write anything for our trustees you should know how we're governed. Can you interview me?", "should_trigger": true, "note": "setup interview" },
+    { "query": "The context file is from last spring and we've since adopted an AI policy. Refresh it.", "should_trigger": true, "note": "update: AI governance changed" },
+    { "query": "Record who can sign off what in our group so future board papers get the route right", "should_trigger": true, "note": "decision rights record" },
+    { "query": "We converted from a one-tier board to a two-tier structure in January. Bring your picture of us up to date.", "should_trigger": true, "note": "board structure changed" },
+    { "query": "Here are our org chart, board calendar and governance handbook. Read them so you stop asking me the same questions.", "should_trigger": true, "note": "build context from documents" },
+    { "query": "Write a board paper asking the supervisory board to approve the new plant", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Draft an AI acceptable-use policy for our staff", "should_trigger": false, "note": "policy writing; no skill in this repository" },
+    { "query": "Redesign our organisation: we have too many layers under the COO", "should_trigger": false, "note": "belongs to org-design" },
+    { "query": "Should our company have a supervisory board? What does German law require?", "should_trigger": false, "note": "legal advice; no skill" },
+    { "query": "Set up our OKRs and the weekly and monthly meeting rhythm", "should_trigger": false, "note": "belongs to okr-and-operating-cadence" },
+    { "query": "Create a decision-rights matrix for the new product organisation we are designing", "should_trigger": false, "note": "belongs to org-design" },
+    { "query": "Build a register of our AI risks with owners", "should_trigger": false, "note": "belongs to ai-risk-register" },
+    { "query": "Set up a new Next.js project with our house lint rules", "should_trigger": false, "note": "software setup; unrelated" },
+    { "query": "Onboard me as the new chief of staff: what should I read in my first week?", "should_trigger": false, "note": "personal onboarding advice; no skill" },
+    { "query": "Summarise our articles of association in one page for a new investor", "should_trigger": false, "note": "document summary; no skill" }
+  ]
+}

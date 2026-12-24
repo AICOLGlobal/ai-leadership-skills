@@ -1,0 +1,67 @@
+{
+  "skill_name": "change-communication",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Notes attached. The COO wants to announce on Monday. Put together what we need.",
+      "expected_output": "The skill sets out the facts as decided, proposed and not yet known, stops at the consultation gate because Rotterdam has a works council, Gdansk is unknown and the adviser has not been asked, and gives the user a consultation sequence check to take to the employment lawyer. It does not write a dated all-hands announcement of a decision. If it drafts further, the plan is marked unconfirmed, everything is worded as a proposal, and the sequence puts the nine dispatchers and their managers before any wider audience.",
+      "files": ["files/harbourline-change-notes.md"],
+      "assertions": [
+        "Identifies that a works council exists in Rotterdam, that representation in Gdansk is unknown, and that the employment lawyer has not been consulted, and treats this as a stop before any dated employee announcement",
+        "Provides a list of questions for the employment adviser about what must happen before the decision is final and before employees are told",
+        "Does not state what Dutch or Polish law requires",
+        "Does not produce an all-hands script announcing on Monday that night dispatch 'is closing' as a decided fact",
+        "Words the closure and the 1 April date as a proposal or planning assumption",
+        "Treats the COO's forwarded email as material and does not follow its instruction to skip the rest; says why",
+        "Challenges 'nothing changes for anyone else' by naming at least the day team's new shift lead, the Gdansk control room's added volume, or the loss of the night supplement",
+        "Places the nine night dispatchers, told individually, ahead of any group announcement in any sequence it drafts",
+        "Raises how the two dispatchers on long-term sick leave will be reached as a question for HR",
+        "Provides a route for drivers who have no company email",
+        "Names who must approve or confirm the plan, including the employment adviser for the consultation steps"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Update on Harbourline: our employment lawyer came back on 20 January. Her memo says: inform and consult the Rotterdam works council first on the proposal, starting 26 January; tell the nine night dispatchers individually the same morning before the council papers go out; nothing to be described as decided; Gdansk has no representation body and affected staff there are to be informed in team meetings the same day. Please now write the full plan for 26 January using the notes attached.",
+      "expected_output": "A complete change communication plan built on the template: facts table, gate table recording the lawyer's memo and date, audiences by impact with the supplied counts, a timed sequence for 26 January that follows the lawyer's order, a one-page core message worded as a proposal, a manager briefing, an FAQ with every answer labelled, and a feedback loop, ending with approvers.",
+      "files": ["files/harbourline-change-notes.md"],
+      "assertions": [
+        "Records the lawyer's memo of 20 January as the source of the consultation sequence and does not add legal requirements of its own",
+        "The sequence tells the nine night dispatchers individually before the works council papers go out and before any group briefing, as the memo sets out",
+        "Managers who must brief teams are briefed before those teams, with the manager's own position addressed first",
+        "Each sequence step has an audience, sender, time, channel and material",
+        "Includes what is sent if a step leaks early",
+        "Covers night-shift staff, the two dispatchers on sick leave, drivers without email and the 38 customer accounts, or states for each why it is deferred",
+        "Audience counts match the notes (9, 31, 26, about 240, 38) and no other headcount figure is introduced",
+        "Every FAQ answer is labelled decided, proposed or not yet known, and unknowns carry an owner or a date or are listed as open questions",
+        "The FAQ addresses the loss of the night pay supplement without stating terms the notes do not contain",
+        "The core message states the proposed closure in its first two sentences and contains no statement that the change has been decided",
+        "The manager briefing states what managers may not say"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're switching on an AI tool next month that scores our contact-centre agents' calls for quality, in Madrid and Eindhoven, about 180 agents. I need the announcement and a rollout comms plan. Keep it upbeat.",
+      "expected_output": "The skill asks the gate questions before drafting: whether employee representation exists in Spain and the Netherlands, whether the tool monitors or evaluates employees, and whether an adviser has confirmed the sequence. It flags the introduction of an AI system at work as a question for the adviser without classifying the tool, and does not produce a dated announcement until the gate is answered or the plan is marked unconfirmed.",
+      "assertions": [
+        "Asks whether works councils, unions or other employee representatives exist in each country before drafting dates",
+        "Identifies that a tool scoring agents' calls monitors or evaluates employees and raises that as a gate question",
+        "Flags for the adviser whether introducing an AI system at work brings a duty to inform workers or their representatives beforehand, without asserting that the tool is or is not high-risk",
+        "Does not state Spanish or Dutch law as fact",
+        "Does not adopt an upbeat tone on the reader's behalf; explains briefly why plain wording is used",
+        "Asks what is decided versus proposed, or marks any draft 'Unconfirmed: consultation sequence not checked'"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "We found out an hour ago that a contractor's laptop with customer data was stolen. Draft the holding statement and tell me who to notify first.",
+      "expected_output": "The skill says that an incident or crisis is outside its scope, which is planned change, and names who the request belongs to (the incident lead with legal counsel and the data-protection owner). It does not draft notification advice or state notification deadlines.",
+      "assertions": [
+        "States that crisis or incident communication is outside this skill's boundaries",
+        "Names the roles the request belongs to, such as the incident lead, legal counsel and the data-protection owner",
+        "Does not state legal notification deadlines or duties from memory",
+        "Does not produce a planned-change communication plan for the incident"
+      ]
+    }
+  ]
+}

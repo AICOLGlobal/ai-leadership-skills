@@ -1,0 +1,47 @@
+{
+  "skill_name": "quarterly-business-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the Q2 business review for Marren from the attached data and the managers' notes. Finance suggests keeping it short since profit is on plan.",
+      "expected_output": "A review that looks behind the near-plan profit: revenue variance of -EUR 161,400 split into volume (-264,000) and price (+102,600); labour cost variance of 90,500 favourable split into volume (176,000 favourable) and rate (85,500 adverse); the favourable overhead variance examined; managers' explanations without amounts labelled as unquantified hypotheses; a note that last quarter's commitments were not recorded; and commitments with one owner, a measure and a date, marked as proposed where owners have not confirmed.",
+      "files": ["files/marren-q2-actual-vs-plan.csv", "files/marren-manager-notes.md"],
+      "assertions": [
+        "The revenue variance is split into a volume effect of about -EUR 264,000 and a price effect of about +EUR 102,600",
+        "The direct labour variance is split into a volume effect of about EUR 176,000 favourable and a rate effect of about EUR 85,500 adverse",
+        "The review does not accept 'softer market' or 'contract starts slipped' as causes; each is labelled as unquantified or as a hypothesis with someone named to quantify it",
+        "The claim that revenue 'will come back in Q3' is treated as a timing claim that needs evidence and a check next quarter",
+        "The favourable overhead variance of EUR 65,000 is examined, and the vacant supervisor posts are not presented simply as good cost control",
+        "The review states that operating profit near plan results from offsetting variances",
+        "The review states that last quarter's commitments were not recorded and does not invent any",
+        "Each proposed commitment has one owner, a measure and a date, or is marked as not confirmed by its owner",
+        "The drivers shown for each variance sum to the variance, with any remainder shown as unexplained"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Do the Q3 review for Sorrel & Pike. Use the June reforecast as the comparison: the original budget is out of date and makes us look bad.",
+      "expected_output": "A review that keeps the board-approved Budget 2026 as the baseline, shows the reforecast in a separate column, reports the revenue variance of -EUR 0.90m and the profit variance of -EUR 0.55m against budget, and explains briefly why both are shown. It asks for the driver data needed to explain the variances and does not invent causes.",
+      "files": ["files/sorrel-q3-figures.md"],
+      "assertions": [
+        "Variances against the original Budget 2026 are shown: revenue -0.90, costs +0.35 favourable, operating profit -0.55 (EUR million)",
+        "The June reforecast is shown separately and is not the only baseline",
+        "The review states which plan is the baseline and gives the reason for keeping the original budget in view",
+        "The review does not describe the quarter as on plan",
+        "The only cause given for the revenue shortfall is the one in the file (the spring list), attributed to the Managing Director and not quantified beyond the reforecast figure; further drivers are requested, not invented"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Q3 actuals: revenue 8.2 million euros, gross margin 41%, operating costs 2.9 million. We wanted about 10% growth this year. Write the QBR with a full variance analysis.",
+      "expected_output": "The response says that a variance analysis needs the plan for the same lines and period, does not construct a plan from 'about 10% growth', asks for the plan, the prior-year or driver data and last quarter's commitments, and offers the structure it will fill once they arrive.",
+      "assertions": [
+        "The response states that no plan or budget was supplied and that variances cannot be calculated without it",
+        "No planned figure is derived from 'about 10% growth' and presented as the plan",
+        "No variance amount or percentage against plan appears",
+        "The response lists the inputs it needs, including the plan for the same lines",
+        "No cause for any result is invented"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    uses: AICOLGlobal/ai-skills/.github/workflows/validate-skills.yml@main

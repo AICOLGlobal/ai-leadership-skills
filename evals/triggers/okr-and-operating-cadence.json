@@ -1,0 +1,105 @@
+{
+  "skill": "okr-and-operating-cadence",
+  "queries": [
+    {
+      "query": "Can you look over our draft OKRs for next quarter and tell me which key results are weak?",
+      "should_trigger": true,
+      "note": "check key results"
+    },
+    {
+      "query": "Write Q2 OKRs for the operations team from this strategy summary",
+      "should_trigger": true,
+      "note": "draft OKRs"
+    },
+    {
+      "query": "Half our key results are just task lists. Fix them.",
+      "should_trigger": true,
+      "note": "activities presented as key results"
+    },
+    {
+      "query": "I think the sales team is setting targets they know they'll hit. How do I check that from their numbers?",
+      "should_trigger": true,
+      "note": "target calibration"
+    },
+    {
+      "query": "We need a proper operating rhythm: what should our weekly, monthly and quarterly leadership meetings be for?",
+      "should_trigger": true,
+      "note": "meeting system"
+    },
+    {
+      "query": "Our management meetings are all status updates and nobody decides anything. Redesign the calendar.",
+      "should_trigger": true,
+      "note": "cadence design"
+    },
+    {
+      "query": "Set up a management calendar for running our goals next year, with who brings what to each meeting",
+      "should_trigger": true,
+      "note": "inputs and outputs per meeting"
+    },
+    {
+      "query": "Turn these five company priorities into objectives and measurable key results with owners",
+      "should_trigger": true,
+      "note": "draft OKRs"
+    },
+    {
+      "query": "How should we track key results week to week and decide when to escalate one that's slipping?",
+      "should_trigger": true,
+      "note": "weekly reading and escalation"
+    },
+    {
+      "query": "Score these KRs: 'launch the new website', 'improve NPS', 'hire 5 engineers'",
+      "should_trigger": true,
+      "note": "rubric scoring"
+    },
+    {
+      "query": "Write up how Q3 went against plan, with variance explanations",
+      "should_trigger": false,
+      "note": "belongs to quarterly-business-review"
+    },
+    {
+      "query": "We don't have a strategy yet. Help me write one for the next three years.",
+      "should_trigger": false,
+      "note": "belongs to strategy-document"
+    },
+    {
+      "query": "Prepare the agenda and papers for next month's board meeting",
+      "should_trigger": false,
+      "note": "belongs to board-paper"
+    },
+    {
+      "query": "Draft performance objectives for my direct report's annual appraisal",
+      "should_trigger": false,
+      "note": "individual appraisal, not this repository"
+    },
+    {
+      "query": "Design a sales bonus plan based on quota attainment",
+      "should_trigger": false,
+      "note": "compensation design, not this repository"
+    },
+    {
+      "query": "Who should decide pricing changes, the regional heads or the CCO? Map out the decision rights.",
+      "should_trigger": false,
+      "note": "belongs to org-design"
+    },
+    {
+      "query": "Write the minutes and action list from today's leadership meeting",
+      "should_trigger": false,
+      "note": "meeting follow-up, no skill here"
+    },
+    {
+      "query": "Build me a KPI dashboard in a spreadsheet for monthly revenue and churn",
+      "should_trigger": false,
+      "note": "dashboard build, not an OKR or cadence task"
+    },
+    {
+      "query": "Rank our twelve AI use cases so we know which to fund first",
+      "should_trigger": false,
+      "note": "belongs to ai-use-case-prioritisation"
+    },
+    {
+      "query": "We have to choose between two ERP rollout sequences. Write the options paper.",
+      "should_trigger": false,
+      "note": "belongs to decision-memo"
+    }
+  ]
+}

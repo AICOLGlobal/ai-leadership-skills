@@ -1,0 +1,105 @@
+{
+  "skill": "ai-vendor-evaluation",
+  "queries": [
+    {
+      "query": "We're choosing between three AI copilots for the support team. Help me evaluate them properly.",
+      "should_trigger": true,
+      "note": "scored comparison"
+    },
+    {
+      "query": "Build a vendor questionnaire for an AI contract-review tool",
+      "should_trigger": true,
+      "note": "questionnaire with evidence"
+    },
+    {
+      "query": "Score these two AI vendors against our requirements. Their answers are attached.",
+      "should_trigger": true,
+      "note": "scoring from evidence"
+    },
+    {
+      "query": "What should I ask the reference customers of this AI transcription vendor?",
+      "should_trigger": true,
+      "note": "reference-call script"
+    },
+    {
+      "query": "Design a proof of value for the AI forecasting product before we commit",
+      "should_trigger": true,
+      "note": "proof-of-value design"
+    },
+    {
+      "query": "Our AI chatbot contract is up for renewal. Should we stay? Evaluate the vendor again.",
+      "should_trigger": true,
+      "note": "renewal evaluation"
+    },
+    {
+      "query": "The vendor says they're ISO 42001 certified and don't train on our data. How do I verify that as part of the selection?",
+      "should_trigger": true,
+      "note": "evidence per claim"
+    },
+    {
+      "query": "Shortlist AI meeting-assistant tools for the exec team with weighted criteria",
+      "should_trigger": true,
+      "note": "requirements and weights"
+    },
+    {
+      "query": "Procurement needs an evaluation pack for the AI coding assistant we want to buy",
+      "should_trigger": true,
+      "note": "evaluation pack"
+    },
+    {
+      "query": "Compare this AI agent platform against our must-haves and flag what legal needs to look at in the contract",
+      "should_trigger": true,
+      "note": "scored comparison and contract questions"
+    },
+    {
+      "query": "Should we build our own assistant or buy one?",
+      "should_trigger": false,
+      "note": "belongs to decision-memo"
+    },
+    {
+      "query": "Which of our AI use cases should we fund first?",
+      "should_trigger": false,
+      "note": "belongs to ai-use-case-prioritisation"
+    },
+    {
+      "query": "Create a risk register for the AI systems we already run",
+      "should_trigger": false,
+      "note": "belongs to ai-risk-register"
+    },
+    {
+      "query": "Review this AI vendor's master services agreement and redline the liability clause",
+      "should_trigger": false,
+      "note": "contract review, for legal counsel"
+    },
+    {
+      "query": "Is our recruitment AI high-risk under the EU AI Act?",
+      "should_trigger": false,
+      "note": "legal classification, for legal counsel"
+    },
+    {
+      "query": "Plan the rollout of the AI agent we just bought, with pilot and rollback",
+      "should_trigger": false,
+      "note": "belongs to ai-agent-rollout-plan"
+    },
+    {
+      "query": "Write our AI strategy and three-year roadmap",
+      "should_trigger": false,
+      "note": "belongs to ai-strategy-and-roadmap"
+    },
+    {
+      "query": "Evaluate three office-cleaning contractors for our sites",
+      "should_trigger": false,
+      "note": "non-AI procurement, not this skill"
+    },
+    {
+      "query": "Negotiate a better price with our LLM API provider. What discount should I ask for?",
+      "should_trigger": false,
+      "note": "commercial negotiation, no price guidance here"
+    },
+    {
+      "query": "Which large language model is best for summarising legal documents?",
+      "should_trigger": false,
+      "note": "model recommendation from memory, not a vendor evaluation"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "ai-agent-rollout-plan",
+  "queries": [
+    { "query": "We want to pilot an AI agent that handles refund requests. Plan the pilot.", "should_trigger": true, "note": "pilot design for an agent" },
+    { "query": "Our support agent pilot is finishing. What needs to be true before we put it into production?", "should_trigger": true, "note": "scale gates" },
+    { "query": "Write the rollout plan for the procurement agent, from first test to full launch", "should_trigger": true, "note": "pilot to production" },
+    { "query": "What permissions should the scheduling agent have at each stage, and when do we take them away?", "should_trigger": true, "note": "permission scopes" },
+    { "query": "Design the human oversight for an agent that drafts and sends customer emails", "should_trigger": true, "note": "human-oversight design" },
+    { "query": "If the agent goes wrong in production, who gets called and how do we switch it off? Write that up.", "should_trigger": true, "note": "incident path and stop" },
+    { "query": "Define success metrics for our agent pilot before it starts next month", "should_trigger": true, "note": "metrics set before the pilot" },
+    { "query": "We need a rollback plan for the claims agent in case scale-up fails", "should_trigger": true, "note": "rollback" },
+    { "query": "The agentic workflow for onboarding is approved. Stage its launch across the three regions.", "should_trigger": true, "note": "staged rollout of an agent" },
+    { "query": "Reviewers are approving everything the agent proposes in seconds. Is our pilot telling us anything?", "should_trigger": true, "note": "oversight reality test and gates" },
+    { "query": "Which of these five agent ideas should we fund first?", "should_trigger": false, "note": "belongs to ai-use-case-prioritisation" },
+    { "query": "Evaluate the three vendors offering customer service agents", "should_trigger": false, "note": "belongs to ai-vendor-evaluation" },
+    { "query": "Add the new support agent's risks to our AI risk register", "should_trigger": false, "note": "belongs to ai-risk-register" },
+    { "query": "Write the announcement telling the service team about the new AI agent and what changes for them", "should_trigger": false, "note": "belongs to change-communication" },
+    { "query": "Build me an agent that answers HR questions from our handbook", "should_trigger": false, "note": "building an agent, not planning its rollout; no skill" },
+    { "query": "Plan the rollout of the new ERP system across our plants", "should_trigger": false, "note": "IT rollout, not an AI agent; no skill" },
+    { "query": "Put our agent programme into the three-year AI roadmap", "should_trigger": false, "note": "belongs to ai-strategy-and-roadmap" },
+    { "query": "Draft the board paper requesting approval to run the agent in production", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Write the system prompt and tool definitions for our refund agent", "should_trigger": false, "note": "engineering task; no skill in this repository" },
+    { "query": "Should we build the agent ourselves or buy one? Recommend an option.", "should_trigger": false, "note": "belongs to decision-memo" }
+  ]
+}

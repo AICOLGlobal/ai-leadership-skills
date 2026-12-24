@@ -1,0 +1,25 @@
+{
+  "skill": "decision-memo",
+  "queries": [
+    { "query": "Help me write up why we should partner with the university lab instead of building the model ourselves", "should_trigger": true, "note": "build or partner choice" },
+    { "query": "Build vs buy for our customer support chatbot: I need a memo for the exec team by Friday", "should_trigger": true, "note": "build or buy memo" },
+    { "query": "We have three options for the warehouse system. Write an options paper with a recommendation for the COO.", "should_trigger": true, "note": "options paper" },
+    { "query": "Should we renew with our current logistics provider or switch? Put it in a recommendation memo.", "should_trigger": true, "note": "choice between options" },
+    { "query": "The CFO and CTO disagree about outsourcing payroll. Document both positions and recommend a way forward.", "should_trigger": true, "note": "decision with recorded dissent" },
+    { "query": "I need to justify to my boss why we're going with vendor B over vendor A. Notes attached.", "should_trigger": true, "note": "decision record with reasons" },
+    { "query": "Turn these workshop notes into a decision document: lease the new site, buy it, or stay where we are", "should_trigger": true, "note": "three-way option decision" },
+    { "query": "We scored the AI use cases last month. Now decide how to deliver the top one: in-house team or a supplier?", "should_trigger": true, "note": "follows ai-use-case-prioritisation" },
+    { "query": "Write a one-pager so the managing director can decide whether to open the Lyon office this year or next", "should_trigger": true, "note": "timing decision with cost of delay" },
+    { "query": "Make the case for and against acquiring our distributor, with a clear recommendation and what would change it", "should_trigger": true, "note": "recommendation memo" },
+    { "query": "Prepare the paper for next month's supervisory board meeting on the acquisition", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Score these three AI vendors on security, data handling and references", "should_trigger": false, "note": "belongs to ai-vendor-evaluation" },
+    { "query": "Rank our twelve AI use case ideas by value and feasibility", "should_trigger": false, "note": "belongs to ai-use-case-prioritisation" },
+    { "query": "Write our three-year strategy: where do we compete and what do we stop doing?", "should_trigger": false, "note": "belongs to strategy-document" },
+    { "query": "Draft a memo to all staff announcing the decision to close the Leeds site", "should_trigger": false, "note": "belongs to change-communication" },
+    { "query": "Explain why Q3 revenue missed the plan", "should_trigger": false, "note": "belongs to quarterly-business-review" },
+    { "query": "Write a memo summarising yesterday's leadership meeting", "should_trigger": false, "note": "meeting summary; no skill" },
+    { "query": "Which is better in general, building or buying software?", "should_trigger": false, "note": "general question, no decision to record" },
+    { "query": "Write an architecture decision record for choosing Postgres over MongoDB", "should_trigger": false, "note": "engineering record; not in this repository" },
+    { "query": "Who should have the final say on pricing decisions in the new structure?", "should_trigger": false, "note": "decision rights design; belongs to org-design" }
+  ]
+}

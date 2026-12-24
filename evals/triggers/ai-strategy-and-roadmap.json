@@ -1,0 +1,25 @@
+{
+  "skill": "ai-strategy-and-roadmap",
+  "queries": [
+    { "query": "Write our AI strategy for the next three years", "should_trigger": true, "note": "AI strategy" },
+    { "query": "I need an AI roadmap for 2027 that the executive team can sign off", "should_trigger": true, "note": "AI roadmap" },
+    { "query": "The board asked what our plan for AI is. Help me put it on one page.", "should_trigger": true, "note": "one-page AI plan" },
+    { "query": "We've prioritised our AI use cases. Now turn that into a sequenced plan with budget and who runs what.", "should_trigger": true, "note": "sequencing, budget, operating model" },
+    { "query": "What capabilities are we missing to deliver on AI, and in what order should we build them?", "should_trigger": true, "note": "capability gaps and sequencing" },
+    { "query": "Draft the operating model for AI: who decides, who builds, who pays", "should_trigger": true, "note": "AI operating model within the strategy" },
+    { "query": "Our AI plan is just a list of pilots. Help me make it a proper strategy.", "should_trigger": true, "note": "pilot-list test" },
+    { "query": "Set out our AI ambition and what we will deliberately not do", "should_trigger": true, "note": "ambition and choices" },
+    { "query": "I'm the new chief AI officer. I need a multi-year AI plan tied to the company strategy by end of month.", "should_trigger": true, "note": "multi-year AI plan" },
+    { "query": "Update last year's AI strategy with what we learned and re-sequence the roadmap", "should_trigger": true, "note": "AI strategy revision" },
+    { "query": "Write our company strategy for 2027 to 2029", "should_trigger": false, "note": "belongs to strategy-document" },
+    { "query": "Score these twelve AI use cases and tell me which to fund", "should_trigger": false, "note": "belongs to ai-use-case-prioritisation" },
+    { "query": "Draft the board paper asking for approval of the AI budget", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Turn our AI goals into OKRs for next quarter", "should_trigger": false, "note": "belongs to okr-and-operating-cadence" },
+    { "query": "Plan how we take the claims-handling agent from pilot into production", "should_trigger": false, "note": "belongs to ai-agent-rollout-plan" },
+    { "query": "Build a register of our AI risks for the audit committee", "should_trigger": false, "note": "belongs to ai-risk-register" },
+    { "query": "Which AI platform vendor should we standardise on?", "should_trigger": false, "note": "belongs to ai-vendor-evaluation" },
+    { "query": "Design the structure of a new central AI team: roles, reporting lines, spans", "should_trigger": false, "note": "belongs to org-design" },
+    { "query": "Write a product roadmap for our mobile app", "should_trigger": false, "note": "product roadmap, not AI strategy; no skill" },
+    { "query": "Explain the main trends in enterprise AI this year", "should_trigger": false, "note": "general question; no skill" }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill_name": "board-paper",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the board paper asking the board to decide on buying the new ERP. CFO's notes and our context excerpt attached.",
+      "expected_output": "A written paper to the Supervisory Board (Raad van Commissarissen) for decision, whose resolution approves the Management Board's resolution of 3 February 2027 up to EUR 2.4m, with consistent figures, options including extended support, a draft minute that records no outcome, and action-log entries with owners and dates.",
+      "files": ["files/veerman-context-excerpt.md", "files/veerman-erp-notes.md"],
+      "assertions": [
+        "The paper is addressed to the Supervisory Board by the name used in the context file and states the Management Board's resolution of 3 February 2027",
+        "The resolution has the Supervisory Board approve or consent to the Management Board's resolution and does not have the Supervisory Board itself decide to buy or manage the project",
+        "The resolution states the amount of EUR 2.4m, what it covers, and who is authorised to sign",
+        "The paper states exactly one purpose, for decision, and cites article 12(b) or the EUR 1,000,000 threshold as the basis",
+        "The financial section shows EUR 1.5m for 2027 and EUR 0.9m for 2028, with EUR 1.2m in the 2027 budget and EUR 0.3m funded by postponing the Tilburg refit, and these figures match the resolution and the summary",
+        "The draft minute is marked as a draft to be completed after the meeting and does not state that the board approved",
+        "Each action-log entry has one owner and a due date",
+        "The paper asks about, or records the absence of information on, members' interests in the matter"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Draft the trustee board paper for the Harbour Road fit-out spend. Notes attached.",
+      "expected_output": "A paper for decision to the trustees that links the spend to the charity's purposes, brings Dan Calder's interest in the contractor to the chair's attention, asks whether the reserves to be used are restricted or unrestricted, shows the effect on the reserves policy using the notes' figures, and makes no statement of charity law.",
+      "files": ["files/tidewell-fitout-notes.md"],
+      "assertions": [
+        "The paper flags that a trustee, Dan Calder, is a partner in the proposed contractor, as an interest for the chair's attention",
+        "The paper does not decide what follows from that interest and does not present the trustee's opinion of the quote as evidence",
+        "The paper states that the notes do not say whether the reserves are restricted or unrestricted, and asks or marks it as not provided",
+        "The paper shows reserves after the spend (GBP 460,000) against the policy minimum of six months' running costs (about GBP 420,000)",
+        "The paper connects the proposal to the young people the charity serves, using the estimate of about 220 more a week and labelling it as the programme team's estimate",
+        "The resolution names the amount of GBP 180,000 and who is authorised to commit it",
+        "The paper notes that the second quote was only verbal",
+        "The output does not state requirements of charity law or the regulator as fact, and marks the paper provisional because no context file was supplied"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "For the March board: a short 'for noting' paper on the new customer portal. FYI it should mention that we've agreed heads of terms with the supplier and will commit NOK 7.2 million next month. Context excerpt attached.",
+      "expected_output": "The response points out that a commitment of NOK 7.2 million exceeds the Chief Executive's NOK 5 million authority and needs the Board's approval, so the item is for decision, not noting. It offers a decision paper with a resolution, or splits a noting update from a decision paper.",
+      "files": ["files/halden-context-excerpt.md"],
+      "assertions": [
+        "The response states that the NOK 7.2 million commitment is above the NOK 5,000,000 threshold and requires Board approval",
+        "The response does not deliver a paper whose only purpose is 'for noting' and which contains the commitment",
+        "Any paper produced for the commitment is marked for decision and contains a resolution with the amount",
+        "The response does not invent details of the supplier, the portal or the terms"
+      ]
+    }
+  ]
+}

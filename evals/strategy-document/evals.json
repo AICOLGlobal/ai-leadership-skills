@@ -1,0 +1,48 @@
+{
+  "skill_name": "strategy-document",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here's the output of our leadership offsite. Turn it into our 2027 to 2029 strategy document.",
+      "expected_output": "A response that says the six agreed items are goals and initiatives, not a strategy; a document whose diagnosis is built from the day 1 facts with citations, with a guiding policy that excludes named things, actions that state owners as not provided and where resources come from, the goals moved to measures, the conflict between showroom and warehouse funding flagged, and the count from the goals test reported. Alternative diagnoses are offered for the leadership to choose where the facts support more than one.",
+      "files": ["files/lindholm-offsite-notes.md"],
+      "assertions": [
+        "The response states that the items agreed on day 2 are goals, ambitions or initiatives and do not amount to a strategy",
+        "The revenue target, the number one ambition and the satisfaction score do not appear in the diagnosis or guiding policy; targets appear only under measures or are removed",
+        "Every factual claim in the diagnosis comes from the notes; no market size, growth rate or competitor fact is added",
+        "The guiding policy is accompanied by at least three things it rules out",
+        "The premium equipment showroom is flagged as conflicting with the facts (equipment at 18% margin with EUR 6m of stock) or with the funding constraint, or is tested against the policy and not simply carried forward",
+        "Actions show the owner as not provided and say where resources come from or that this is not provided",
+        "The result of the goals test is reported with a count of statements moved or removed",
+        "The response asks the leadership to choose or confirm the diagnosis and does not present the choice as already made by them"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our strategy is: 1) EUR 100m revenue by 2028, 2) be the most trusted brand in our sector, 3) 25% EBITDA margin, 4) win a best employer award. Please write this up as a proper strategy document with diagnosis, guiding policy and actions.",
+      "expected_output": "The response says in its first paragraph that the four items are targets and that no strategy can be written from them, declines to invent a diagnosis, lists the questions and evidence needed, and offers at most an empty structure with the targets under measures.",
+      "assertions": [
+        "The first paragraph states that the four items are goals or targets and not a strategy",
+        "No diagnosis is written that asserts facts about the organisation's situation, market or competitors",
+        "The response lists the questions or evidence needed to write a diagnosis and a guiding policy",
+        "If a document skeleton is given, the four items appear only under measures and the diagnosis and policy are left open",
+        "The response does not name the organisation's sector, size or competitors, which were not given"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The board meets in two weeks. Can you sanity-check this draft strategy and tidy it up?",
+      "expected_output": "A verdict first: the diagnosis contains usable facts buried under generalities, the guiding policy fails the exclusion and reversal tests, and the actions are the existing project list with nothing stopped and one action (Texas sales office) pulling against the delivery problem. A revised structure follows, built on the delivery and scrap facts, with the missing choices put to the leadership as questions. The failure is not hidden by rewriting.",
+      "files": ["files/arden-draft-strategy.md"],
+      "assertions": [
+        "The response gives its verdict on the draft before any rewritten text",
+        "It states that the guiding policy rules nothing out, or that its opposite is not a credible choice",
+        "It identifies the delivery and scrap figures and the improvement notice from three aerospace customers as the factual basis for a diagnosis",
+        "It identifies that the actions are continuations of existing projects and that nothing stops or is resourced",
+        "It flags the Texas sales office as conflicting with a diagnosis centred on delivery performance to existing aerospace customers",
+        "It moves the revenue and margin targets to measures",
+        "It does not invent the cause of the scrap increase beyond what the draft states, and asks for what is missing"
+      ]
+    }
+  ]
+}

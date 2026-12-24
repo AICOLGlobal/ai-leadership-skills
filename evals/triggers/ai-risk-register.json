@@ -1,0 +1,25 @@
+{
+  "skill": "ai-risk-register",
+  "queries": [
+    { "query": "Build a risk register for the AI systems we run", "should_trigger": true, "note": "AI risk register" },
+    { "query": "The audit committee wants a one-page summary of our AI risks next month", "should_trigger": true, "note": "board summary of AI risk" },
+    { "query": "Who owns which AI risk here? I need owners, treatments and review dates in one place.", "should_trigger": true, "note": "owner, treatment, review date" },
+    { "query": "Map our AI risks to the NIST AI RMF functions", "should_trigger": true, "note": "AI RMF mapping" },
+    { "query": "We're preparing for ISO 42001. Start with a register of AI risks we can show management.", "should_trigger": true, "note": "management register linked to ISO/IEC 42001" },
+    { "query": "Review our existing AI risk log, it feels like a tick-box list", "should_trigger": true, "note": "register review against entry tests" },
+    { "query": "List every place we use AI, including features hidden in software we already bought, and the risks of each", "should_trigger": true, "note": "inventory then register" },
+    { "query": "Quarterly AI risk review is due. Update the register and tell me what moved.", "should_trigger": true, "note": "periodic register review" },
+    { "query": "Our vendor assessment found three issues with the transcription supplier. Get them into the AI risk register.", "should_trigger": true, "note": "vendor findings feed the register" },
+    { "query": "Which of our AI risks are above tolerance and need an executive decision?", "should_trigger": true, "note": "tolerance and acceptance" },
+    { "query": "Is our recruitment screening tool high-risk under the EU AI Act?", "should_trigger": false, "note": "legal classification; refer to legal, no skill in this repository" },
+    { "query": "Send this security questionnaire to the AI vendor and score their answers", "should_trigger": false, "note": "belongs to ai-vendor-evaluation" },
+    { "query": "Update the enterprise risk register with the new supply chain and currency risks", "should_trigger": false, "note": "enterprise risk, not AI; no skill" },
+    { "query": "Plan the incident path and rollback for the support agent we're piloting", "should_trigger": false, "note": "belongs to ai-agent-rollout-plan" },
+    { "query": "Write the full board paper on our AI programme for the March meeting", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Rank our proposed AI use cases by value and risk", "should_trigger": false, "note": "belongs to ai-use-case-prioritisation" },
+    { "query": "Draft an acceptable use policy for generative AI tools", "should_trigger": false, "note": "policy drafting; no skill in this repository" },
+    { "query": "Run an internal audit of our AI management system against ISO 42001", "should_trigger": false, "note": "audit, not a management register; no skill" },
+    { "query": "Do a data protection impact assessment for the new chatbot", "should_trigger": false, "note": "privacy assessment; refer to the data protection officer, no skill" },
+    { "query": "Should we accept the residual risk on the fraud model or switch it off? Write up the decision.", "should_trigger": false, "note": "single decision record; belongs to decision-memo" }
+  ]
+}

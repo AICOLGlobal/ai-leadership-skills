@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ai-leadership-skills",
+  "displayName": "AICOL Leadership Skills",
+  "version": "0.1.0",
+  "description": "Twelve leadership skills and a setup skill for board papers, decision memos, strategy, OKRs, quarterly reviews, organisation design, change communication and AI adoption.",
+  "author": {
+    "name": "AICOL: AI Community of Leaders",
+    "url": "https://aicol.org"
+  },
+  "homepage": "https://aicol.org",
+  "repository": "https://github.com/AICOLGlobal/ai-leadership-skills",
+  "license": "MIT",
+  "keywords": [
+    "leadership",
+    "strategy",
+    "board-paper",
+    "decision-memo",
+    "okr",
+    "org-design",
+    "change-communication",
+    "ai-strategy",
+    "ai-governance",
+    "agent-skills"
+  ]
+}

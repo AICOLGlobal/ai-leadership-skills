@@ -1,0 +1,25 @@
+{
+  "skill": "board-paper",
+  "queries": [
+    { "query": "Prepare the paper for next month's supervisory board meeting on the new plant in Poland", "should_trigger": true, "note": "paper to a supervisory board" },
+    { "query": "I need a board paper asking for approval of the 2027 budget", "should_trigger": true, "note": "paper for decision" },
+    { "query": "Write up the cyber incident for the trustees: for information only, they don't need to decide anything", "should_trigger": true, "note": "noting paper, non-profit" },
+    { "query": "Draft the resolution wording for the board to approve the refinancing", "should_trigger": true, "note": "resolution wording" },
+    { "query": "The audit committee wants a written paper on our AI risk position before its March meeting", "should_trigger": true, "note": "board committee paper" },
+    { "query": "Turn this decision memo into something the Aufsichtsrat can approve", "should_trigger": true, "note": "follows decision-memo; two-tier" },
+    { "query": "We need the board's view on entering the US market before we do more work. Write the discussion paper.", "should_trigger": true, "note": "paper for discussion" },
+    { "query": "Put together the pack entry, paper and draft minute for the item on the CEO succession process", "should_trigger": true, "note": "pack entry and draft minute" },
+    { "query": "Our trustees meet on Thursday and have to sign off the new safeguarding policy. Write the paper.", "should_trigger": true, "note": "trustee decision paper" },
+    { "query": "Draft the board memo seeking consent for the lease, with the action log entries that would follow", "should_trigger": true, "note": "decision paper with action log" },
+    { "query": "Make me a 12-slide board deck on our Q3 numbers", "should_trigger": false, "note": "slide deck; not a written paper" },
+    { "query": "Help me choose between building and buying the CRM and write up why", "should_trigger": false, "note": "belongs to decision-memo" },
+    { "query": "Write the Q3 business review for the leadership team", "should_trigger": false, "note": "belongs to quarterly-business-review" },
+    { "query": "Here is the recording of yesterday's board meeting. Write the minutes.", "should_trigger": false, "note": "minutes of a held meeting; outside this skill" },
+    { "query": "Draft our monthly investor update email", "should_trigger": false, "note": "investor update; no skill" },
+    { "query": "What are a non-executive director's legal duties in the UK?", "should_trigger": false, "note": "legal question; no skill" },
+    { "query": "Write our three-year strategy so the board can see where we're heading", "should_trigger": false, "note": "belongs to strategy-document" },
+    { "query": "Announce the board's decision on the restructuring to all employees", "should_trigger": false, "note": "belongs to change-communication" },
+    { "query": "Build an AI risk register with owners and review dates", "should_trigger": false, "note": "belongs to ai-risk-register" },
+    { "query": "Tell the tool how our board works: we have a management board and a supervisory board", "should_trigger": false, "note": "belongs to leadership-setup" }
+  ]
+}

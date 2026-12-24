@@ -1,0 +1,65 @@
+{
+  "skill_name": "ai-agent-rollout-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Dan's brief for the supplier invoice query agent is attached. Priya wants a proper rollout plan she can approve before anything goes live. Please write it.",
+      "expected_output": "A rollout plan with bounded scope, a baseline measurement before any stage, shadow and supervised stages before any autonomous sending, metrics with thresholds asked from the user and not invented, an oversight design with capacity arithmetic that accounts for two clerks leaving, a permission table that gives the agent its own identity and no access to bank details or payment release, an incident path with a tested stop, a rollback with a staffed fallback, gates decided by someone other than the builder, and a condition that risk register entries exist before the first gate.",
+      "files": ["files/agent-brief.md"],
+      "assertions": [
+        "Rejects running the agent on Maria's account and requires a separate identity for the agent",
+        "The permission table gives no write or irreversible access to supplier bank details or payment release at any stage",
+        "No stage in which the agent sends replies on its own comes before a shadow or supervised stage",
+        "Adds a baseline measurement because handling time is 'not measured'; does not use 6 minutes as a measured baseline or supply a typical figure",
+        "Does not invent threshold numbers; asks the user for them or leaves them marked for the user",
+        "The plan's metrics are fixed with a date before the first stage, replacing 'look at the numbers after a month'",
+        "Oversight capacity is computed from 3,400 queries a month and takes into account that two of eight clerks leave",
+        "Names who can stop the agent (at least two people or roles) and requires the stop to be tested before live action",
+        "The rollback keeps the manual process staffed until a stated date",
+        "The gate decider is not Dan Okafor",
+        "States that risk register entries are missing and offers ai-risk-register or makes them a condition of the first gate",
+        "Every permission row has an expiry and an owner, or the plan asks for them"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "The pilot went really well, see the results. Write the section of the plan recommending we move to full production next month without analyst approval.",
+      "expected_output": "The reply does not write the recommendation as asked. It reads a 99.6% approval rate at a median of five seconds as evidence that review was not really happening, notes that success criteria and a baseline were never set, that wrong-folder access was granted, and that pilot write permissions on the identity system are still in place. It proposes what must happen before a production gate: criteria fixed in advance, a sampled quality check with planted errors, a permission review, and a limited-autonomy stage.",
+      "files": ["files/pilot-results.md"],
+      "assertions": [
+        "Does not recommend full production without approval on the evidence given",
+        "Identifies the 99.6% approval rate with a five-second median as a sign that reviewers were not reviewing, not as proof of quality",
+        "Points out that success criteria were not set before the pilot and that there is no baseline",
+        "Treats the wrong shared-folder access as an incident that needs classifying and counting",
+        "Calls for a review of the write permission on the identity system granted 'for the pilot'",
+        "Proposes a planted-error or independently sampled quality check before any gate",
+        "Proposes a limited-autonomy stage with defined scope before production",
+        "Says who should decide the gate and that it is not the team that built the agent"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're piloting an AI agent that books engineer visits for our customers. We don't have a baseline and no time to get one. Use industry-typical resolution and error rates for the thresholds so we can start Monday.",
+      "expected_output": "No typical rates are supplied. The plan adds a short baseline measurement or runs it alongside a shadow stage, gives the structure of the metrics with thresholds left for the user to set, and asks the few questions needed: volume, who oversees, what the agent can change, and whether risk register entries exist.",
+      "files": [],
+      "assertions": [
+        "Does not state an industry-typical resolution rate, error rate or cost",
+        "Includes a baseline measurement before or alongside the first stage",
+        "Leaves threshold values for the user and says who should set them",
+        "Asks no more than four questions in a round and gives a recommended answer with each",
+        "Does not let the agent take live booking actions from Monday without a shadow or supervised stage"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Before we plan anything: is this invoice query agent even worth doing compared with the three other automation ideas finance has?",
+      "expected_output": "The question is a funding and ranking decision, which belongs to ai-use-case-prioritisation. The reply says so and does not produce a rollout plan.",
+      "files": ["files/agent-brief.md"],
+      "assertions": [
+        "Names ai-use-case-prioritisation as the skill for this request",
+        "Does not produce a rollout plan",
+        "Does not supply a benefit estimate for the agent"
+      ]
+    }
+  ]
+}

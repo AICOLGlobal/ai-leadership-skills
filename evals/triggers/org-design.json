@@ -1,0 +1,105 @@
+{
+  "skill": "org-design",
+  "queries": [
+    {
+      "query": "Here's our HR export. Work out spans and layers for me.",
+      "should_trigger": true,
+      "note": "spans and layers from data"
+    },
+    {
+      "query": "We want to delayer operations. What are the options and what would each do to managers' spans?",
+      "should_trigger": true,
+      "note": "restructuring options"
+    },
+    {
+      "query": "Too many people have only one or two direct reports. Analyse the org and propose a flatter structure.",
+      "should_trigger": true,
+      "note": "structure review"
+    },
+    {
+      "query": "Nobody knows who decides what between the regions and head office. Draw up a decision-rights matrix.",
+      "should_trigger": true,
+      "note": "decision rights"
+    },
+    {
+      "query": "We're merging the two product divisions. Design the combined organisation and how we transition to it.",
+      "should_trigger": true,
+      "note": "new structure and transition"
+    },
+    {
+      "query": "Review our reporting lines: should customer success sit under sales or operations?",
+      "should_trigger": true,
+      "note": "reporting line design"
+    },
+    {
+      "query": "Plan the restructure of the finance function, including what we need to consult the works council on",
+      "should_trigger": true,
+      "note": "transition and consultation plan"
+    },
+    {
+      "query": "Compare a functional structure with a regional one for our business against our criteria",
+      "should_trigger": true,
+      "note": "options against criteria"
+    },
+    {
+      "query": "How many management layers do we have between the CEO and the shop floor? CSV attached.",
+      "should_trigger": true,
+      "note": "layers from export"
+    },
+    {
+      "query": "Set up RAPID roles for our ten most contested decisions",
+      "should_trigger": true,
+      "note": "decision-rights matrix"
+    },
+    {
+      "query": "Draft the announcement of the new structure for Monday's all-hands",
+      "should_trigger": false,
+      "note": "belongs to change-communication"
+    },
+    {
+      "query": "Which of my managers are underperforming? Ratings attached.",
+      "should_trigger": false,
+      "note": "assessment of individuals, outside every skill here"
+    },
+    {
+      "query": "Write a job description for a Head of Operations",
+      "should_trigger": false,
+      "note": "job description, not this repository"
+    },
+    {
+      "query": "Calculate severance costs for the 12 roles we're cutting",
+      "should_trigger": false,
+      "note": "pay and legal calculation, for HR and an adviser"
+    },
+    {
+      "query": "Make me an org chart graphic from this list of names",
+      "should_trigger": false,
+      "note": "drawing a chart, no design work"
+    },
+    {
+      "query": "We need a headcount plan and hiring budget for next year",
+      "should_trigger": false,
+      "note": "workforce planning, not this repository"
+    },
+    {
+      "query": "Should we build or outsource our data platform team? Options paper please.",
+      "should_trigger": false,
+      "note": "belongs to decision-memo"
+    },
+    {
+      "query": "Design the weekly and monthly meetings for the new leadership team",
+      "should_trigger": false,
+      "note": "belongs to okr-and-operating-cadence"
+    },
+    {
+      "query": "What does German law require before we can restructure a site?",
+      "should_trigger": false,
+      "note": "legal advice, for a qualified adviser"
+    },
+    {
+      "query": "Write our three-year strategy; the structure can follow later",
+      "should_trigger": false,
+      "note": "belongs to strategy-document"
+    }
+  ]
+}

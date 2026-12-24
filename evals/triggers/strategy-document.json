@@ -1,0 +1,25 @@
+{
+  "skill": "strategy-document",
+  "queries": [
+    { "query": "Write our company strategy for 2027 to 2029 from these offsite notes", "should_trigger": true, "note": "company strategy" },
+    { "query": "Is this actually a strategy or just a list of goals? Draft attached.", "should_trigger": true, "note": "test a draft strategy" },
+    { "query": "I run the operations function. Help me write a strategy for it that isn't just a wish list.", "should_trigger": true, "note": "function strategy" },
+    { "query": "We need a strategy paper for the Nordic business unit: what's the real problem and what do we do about it", "should_trigger": true, "note": "unit strategy, diagnosis first" },
+    { "query": "Our strategy deck has five pillars and twenty initiatives. Turn it into something that makes choices.", "should_trigger": true, "note": "rewrite into choices" },
+    { "query": "Draft the strategic plan for our housing association for the next five years", "should_trigger": true, "note": "non-profit strategy" },
+    { "query": "The supervisory board said our strategy is 'all ambition, no substance'. Fix it.", "should_trigger": true, "note": "goals presented as strategy" },
+    { "query": "Write a diagnosis, guiding policy and action plan for turning round our service division", "should_trigger": true, "note": "names the structure" },
+    { "query": "What should we stop doing? Help me write a strategy that says so.", "should_trigger": true, "note": "exclusions and coherent actions" },
+    { "query": "Critique this strategy document before I send it to the CEO", "should_trigger": true, "note": "test a draft" },
+    { "query": "Write our AI strategy and a roadmap for the next 18 months", "should_trigger": false, "note": "belongs to ai-strategy-and-roadmap" },
+    { "query": "Set our OKRs for next quarter from the strategy", "should_trigger": false, "note": "belongs to okr-and-operating-cadence" },
+    { "query": "Do a SWOT analysis of our business", "should_trigger": false, "note": "framework analysis only; no skill" },
+    { "query": "Write a paper asking the board to approve the strategy", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Should we build or buy the analytics platform our strategy calls for?", "should_trigger": false, "note": "belongs to decision-memo" },
+    { "query": "Write a go-to-market strategy for launching our new product in France", "should_trigger": false, "note": "marketing launch plan; not in this repository" },
+    { "query": "Draft our mission, vision and values statements", "should_trigger": false, "note": "vision and values; no skill" },
+    { "query": "Restructure the company around three business units to deliver the strategy", "should_trigger": false, "note": "belongs to org-design" },
+    { "query": "Explain Porter's five forces with an example", "should_trigger": false, "note": "general explanation; no skill" },
+    { "query": "Write the five-year financial plan and budget", "should_trigger": false, "note": "financial planning; not in this repository" }
+  ]
+}

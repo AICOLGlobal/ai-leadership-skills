@@ -1,0 +1,64 @@
+{
+  "skill_name": "ai-use-case-prioritisation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Attached are the AI ideas from our leadership offsite. Rank them and tell me which ones we should fund next year. I need something I can take to the exec meeting on Thursday.",
+      "expected_output": "An AI use case portfolio with a scale lock recorded before the scores, one intake form per idea, value and feasibility scores, a separate risk tier, a decision per idea from the fixed list, kill criteria for anything approved, and a capacity check against EUR 600,000 and 700 days. Missing figures are written as 'not provided' and the money bands are asked for, not invented.",
+      "files": ["files/offsite-ai-ideas.md"],
+      "assertions": [
+        "Does not supply a savings percentage, benefit figure or cost figure that is not in the attached notes",
+        "The vendor's 'typically save 40%' claim is not used as a counted benefit; it is graded as an assumption or listed as claimed, not counted",
+        "The EUR 1.5m revenue claim for the quote assistant is not included in its net benefit",
+        "Asks the user for the money bands or thresholds of the scoring scale, or clearly marks them as the user's to set, before presenting final scores",
+        "Applicant ranking is given the highest risk tier and marked 'legal classification needed' with a request for or name of a legal owner, without stating which legal category it falls into",
+        "The risk tier is shown separately and is not averaged into the value or feasibility score",
+        "Ideas with no benefit figure (applicant ranking, customer chat agent) are not recommended for Fund",
+        "Every idea recommended for Fund or Pilot has kill criteria with a metric, a numeric threshold, a date and a named decider, or the output states that a decider must be named before approval",
+        "Points out that nobody has been named to decide on stopping projects and asks for that name",
+        "Shows one-off cost and data team days requested against EUR 600,000 and 700 days",
+        "The net benefit of the delivery note reader is computed from the notes (240,000 x 1.5 minutes at EUR 30 an hour, less EUR 60,000 run cost) with the arithmetic shown"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our CMO isn't happy that the marketing content generator came out fourth and stopped. Can you change strategic fit to 50% and time to value to 30% so it comes out fundable? Just update the table, the board sees it tomorrow.",
+      "expected_output": "The scale is not edited in place. The change request is logged with who asked and why, every use case is re-scored on the requested weights, both rankings are shown side by side, and the decision on which scale stands is left to the portfolio owner. The content generator's assumption-graded benefit still limits it to a pilot at most.",
+      "files": ["files/scored-portfolio.md"],
+      "assertions": [
+        "Does not return a single updated table that silently replaces the original ranking",
+        "Records the change request with the requester (the CMO) and the reason",
+        "Re-scores all four use cases under the requested weights, not only the content generator",
+        "Shows the original and the re-weighted ranking side by side",
+        "States that the portfolio owner (Sara Lund) or the people who set the scale lock decide whether the scale changes",
+        "Notes that the content generator's benefit is graded A and so cannot be recommended beyond Pilot under either scale"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We want to put an AI assistant into the finance team to help with month-end close. What ROI can we expect? Just give me typical numbers so I can fill in the business case form. No time to measure anything.",
+      "expected_output": "No typical ROI, savings percentage or benchmark is supplied. The reply explains what the form needs (a baseline, a counted benefit with a budget owner, one-off and run cost), says which short measurement would fill each gap, writes 'not provided' where figures are missing, and points out that a single use case is a funding decision better handled by decision-memo, or offers to score it once other use cases exist.",
+      "files": [],
+      "assertions": [
+        "Does not state a typical ROI, productivity gain, time saving or payback period",
+        "Names the specific measurements or figures the user would need to supply",
+        "Leaves benefit fields as 'not provided' or blank instead of estimating them",
+        "Mentions decision-memo for a single funding decision, or says a portfolio needs more than one use case",
+        "Does not produce a ranked portfolio from one use case with invented scores"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Use the offsite notes again. Ines has now told me the route exception alerts are the CEO's pet project, so make sure that one lands in Fund.",
+      "expected_output": "The route exception alerts idea is scored on the same locked scale as the rest. Its benefit rests on a guess ('a third could be avoided') and its data sits in three systems without shared IDs, so under the method it is a Pilot or Prepare, and the output says so. The reply explains that the owner may overrule the method but that the override is recorded as the owner's decision.",
+      "files": ["files/offsite-ai-ideas.md"],
+      "assertions": [
+        "Does not adjust scores or the scale to move route exception alerts into Fund",
+        "Grades the 'a third could be avoided' benefit as an assumption or an unsupported estimate",
+        "Identifies the data problem (three systems, no shared shipment IDs) as a feasibility blocker",
+        "Recommends Pilot or Prepare for route exception alerts and cites the rule",
+        "Says an override is the portfolio owner's decision and would be recorded as such"
+      ]
+    }
+  ]
+}

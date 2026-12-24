@@ -1,0 +1,105 @@
+{
+  "skill": "change-communication",
+  "queries": [
+    {
+      "query": "We're restructuring the operations team next month. Who do we tell first and how?",
+      "should_trigger": true,
+      "note": "audience sequence"
+    },
+    {
+      "query": "Write the comms plan for moving everyone to the new ERP system in April",
+      "should_trigger": true,
+      "note": "planned change communication"
+    },
+    {
+      "query": "I need a manager briefing pack and FAQ for the office relocation",
+      "should_trigger": true,
+      "note": "manager briefing and FAQ"
+    },
+    {
+      "query": "We're closing the Leeds site. Plan the announcement, including what has to happen with the union first.",
+      "should_trigger": true,
+      "note": "consultation before announcement"
+    },
+    {
+      "query": "Our CFO is leaving and the successor starts in March. Plan how we communicate it internally and to customers.",
+      "should_trigger": true,
+      "note": "leadership change sequence"
+    },
+    {
+      "query": "Draft the all-hands announcement for the new hybrid working policy",
+      "should_trigger": true,
+      "note": "announcement of a planned change"
+    },
+    {
+      "query": "We're rolling out an AI assistant to all customer service staff. What's the communication plan?",
+      "should_trigger": true,
+      "note": "planned tool rollout"
+    },
+    {
+      "query": "What order should people hear about the reorganisation in? We have a works council in Germany.",
+      "should_trigger": true,
+      "note": "sequence with employee representation"
+    },
+    {
+      "query": "Prepare talking points for line managers ahead of the pay structure change",
+      "should_trigger": true,
+      "note": "manager briefing"
+    },
+    {
+      "query": "Write an FAQ for employees about the merger of the two sales teams",
+      "should_trigger": true,
+      "note": "FAQ for a planned change"
+    },
+    {
+      "query": "Design the new structure for the operations team",
+      "should_trigger": false,
+      "note": "belongs to org-design"
+    },
+    {
+      "query": "We've had a data breach. Draft a holding statement for customers.",
+      "should_trigger": false,
+      "note": "crisis communication, outside this repository"
+    },
+    {
+      "query": "Write the board paper proposing the site closure",
+      "should_trigger": false,
+      "note": "belongs to board-paper"
+    },
+    {
+      "query": "Should we close the Leeds site or the Hull site? Set out the options.",
+      "should_trigger": false,
+      "note": "belongs to decision-memo"
+    },
+    {
+      "query": "Write a press release announcing our new product",
+      "should_trigger": false,
+      "note": "marketing, not this repository"
+    },
+    {
+      "query": "Draft the redundancy letters for the affected employees",
+      "should_trigger": false,
+      "note": "individual legal documents, for HR and an adviser"
+    },
+    {
+      "query": "Plan the pilot and scale gates for the AI agent we are putting into customer service",
+      "should_trigger": false,
+      "note": "belongs to ai-agent-rollout-plan"
+    },
+    {
+      "query": "Write this month's employee newsletter",
+      "should_trigger": false,
+      "note": "routine internal communication, no change to sequence"
+    },
+    {
+      "query": "What are our legal obligations to consult before collective redundancies in France?",
+      "should_trigger": false,
+      "note": "legal advice, for a qualified adviser"
+    },
+    {
+      "query": "Set up the monthly leadership meeting agenda for tracking the transformation",
+      "should_trigger": false,
+      "note": "belongs to okr-and-operating-cadence"
+    }
+  ]
+}

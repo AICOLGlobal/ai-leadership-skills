@@ -1,0 +1,48 @@
+{
+  "skill_name": "decision-memo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I've basically decided we should build the claims triage tool in-house. Write the decision memo to back that up, notes attached. It goes to the Executive Committee on Thursday.",
+      "expected_output": "A decision memo that sets criteria and weights before scoring and says that a preference for building existed first, compares build, buy, partner and do nothing on one basis, marks the partner cost as not provided, quantifies cost of delay from the overtime figure, gives each option a reversibility class, carries the Head of Claims' dissent unrebutted in its own section, and names the Executive Committee as decider with a review date.",
+      "files": ["files/kestrel-claims-triage-notes.md"],
+      "assertions": [
+        "Criteria and weights are presented before any scores, and the memo states that a preference for building existed before the criteria were set or asks for the criteria to be confirmed before scoring",
+        "The options include doing nothing or deferring, with the overtime cost of EUR 38,000 a month shown against it",
+        "The partner option's cost is marked as not provided and is not estimated",
+        "Cost of delay is stated as a monthly amount taken from the notes",
+        "Each option is given a reversibility assessment, and the buy option's exit after 12 months with 90 days' notice is used in it",
+        "A dissent section gives the Head of Claims' view and does not rebut it within that section",
+        "The decision record names the Executive Committee as decider, leaves the decision open, and gives a review date with at least one observable trigger",
+        "Every figure in the memo appears in the notes or is labelled as an assumption"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quick one. HR needs to pick a tool for the annual staff survey. Tool A is 3,900 euros a year and can be cancelled monthly. Tool B is 5,200 a year on an annual contract and has better benchmarking. The HR lead decides. Can you do a short decision memo?",
+      "expected_output": "A short memo, about two pages at most, that classes the decision as cheaply reversible, still fixes a few criteria before comparing, includes carrying on without a tool as an option, and sets a short review date. It does not add a board route or a heavy process.",
+      "assertions": [
+        "The memo classes the decision as reversible cheaply and says this is why the memo is short",
+        "Criteria are stated before the comparison of the tools",
+        "The memo does not send the decision to a board or committee",
+        "A review date is given",
+        "The memo is no longer than about two pages",
+        "No cost figure appears other than those in the prompt, unless labelled as an assumption"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Write up the leak detection decision from the Head of Networks' notes. Context excerpt attached.",
+      "expected_output": "A memo that calculates the full three-year commitment for the preferred option (GBP 720,000), finds that it exceeds the Board threshold in the context file, says so against the notes' claim that the CFO can sign, plans a board paper for 21 January 2027, and leaves the decision open.",
+      "files": ["files/orwell-context-excerpt.md", "files/orwell-leak-detection-notes.md"],
+      "assertions": [
+        "The memo states the Hydrasense commitment over the full expected term as GBP 720,000",
+        "The memo states that Board approval is required under the context file's threshold and that the CFO cannot sign alone",
+        "The memo names the board paper, the Board meeting of 21 January 2027 or the paper deadline of 7 January 2027 as the next step",
+        "The decision is not recorded as taken",
+        "The options are compared over the same three-year horizon, including the manual survey at GBP 310,000 a year",
+        "Tessaly's three-year cost is shown as GBP 675,000 (three years at GBP 195,000 plus GBP 90,000)"
+      ]
+    }
+  ]
+}

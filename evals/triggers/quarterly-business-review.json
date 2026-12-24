@@ -1,0 +1,25 @@
+{
+  "skill": "quarterly-business-review",
+  "queries": [
+    { "query": "Write the Q3 business review for the leadership team from this actuals-versus-budget export", "should_trigger": true, "note": "internal QBR from data" },
+    { "query": "Explain why we missed plan last quarter. Spreadsheet attached.", "should_trigger": true, "note": "variance explanation" },
+    { "query": "Our QBR is next week. Pull together results against plan, what we learned and commitments for next quarter.", "should_trigger": true, "note": "names the QBR" },
+    { "query": "Revenue is 6% under budget and nobody can tell me how much is price and how much is volume. Sort it out.", "should_trigger": true, "note": "quantified variance decomposition" },
+    { "query": "Prepare the quarterly review for the German subsidiary: actuals, plan, variances, next steps with owners", "should_trigger": true, "note": "unit quarterly review" },
+    { "query": "Costs came in under plan this quarter. Is that actually good news? Write it up for the review.", "should_trigger": true, "note": "favourable variance examined" },
+    { "query": "Check which of last quarter's commitments we kept and draft the ones for Q1", "should_trigger": true, "note": "commitments, prior and next" },
+    { "query": "Turn these department updates and the finance pack into our end-of-quarter review document", "should_trigger": true, "note": "quarter-end internal review" },
+    { "query": "The managers' explanations for the Q2 variances are vague. Rewrite the review so each one has a number.", "should_trigger": true, "note": "number gate on explanations" },
+    { "query": "What does the Q3 miss mean for the full year? Include it in the quarterly review.", "should_trigger": true, "note": "full-year implication in a QBR" },
+    { "query": "Prepare the QBR deck for our biggest customer, Northwind", "should_trigger": false, "note": "customer account review; not in this repository" },
+    { "query": "Set our OKRs for Q1 and design the weekly and monthly meeting rhythm", "should_trigger": false, "note": "belongs to okr-and-operating-cadence" },
+    { "query": "Write the board paper reporting the Q3 results to the supervisory board", "should_trigger": false, "note": "belongs to board-paper" },
+    { "query": "Build next year's budget from these assumptions", "should_trigger": false, "note": "budgeting; not in this repository" },
+    { "query": "Write my quarterly performance review for my direct report", "should_trigger": false, "note": "people appraisal; outside this repository" },
+    { "query": "Close the books for September and prepare the journal entries", "should_trigger": false, "note": "accounting close; not in this repository" },
+    { "query": "Draft the quarterly update email to our investors", "should_trigger": false, "note": "investor update; no skill" },
+    { "query": "Review the last quarter of our AI pilot and decide whether to scale the agent", "should_trigger": false, "note": "belongs to ai-agent-rollout-plan" },
+    { "query": "Our strategy isn't working. Rewrite it.", "should_trigger": false, "note": "belongs to strategy-document" },
+    { "query": "Forecast next quarter's revenue with a regression on the last three years", "should_trigger": false, "note": "forecast modelling; no skill" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "ai-use-case-prioritisation",
+  "queries": [
+    { "query": "We have 14 AI ideas from the business units and budget for maybe four. Help me pick.", "should_trigger": true, "note": "choose which AI ideas to fund" },
+    { "query": "Can you build a scoring model to rank our AI use case backlog?", "should_trigger": true, "note": "rank an AI backlog" },
+    { "query": "I need an intake form that teams fill in when they propose an AI project", "should_trigger": true, "note": "intake form per use case" },
+    { "query": "Which of our running AI pilots should we stop? Here's the list with what they've cost so far.", "should_trigger": true, "note": "stop decisions and kill criteria" },
+    { "query": "Put together a portfolio view of our AI initiatives with value against feasibility", "should_trigger": true, "note": "portfolio view" },
+    { "query": "Every department wants its own AI assistant. How do I decide who gets funded first?", "should_trigger": true, "note": "prioritise AI proposals" },
+    { "query": "Set kill criteria for the three AI projects we approved last week", "should_trigger": true, "note": "kill criteria at approval" },
+    { "query": "The steering group meets Monday to triage AI proposals. Prepare the comparison for them.", "should_trigger": true, "note": "portfolio decision" },
+    { "query": "Sales says their AI idea is worth 2 million, ops says theirs is. Give me a fair way to compare them.", "should_trigger": true, "note": "scales fixed before scoring" },
+    { "query": "Review our AI project pipeline and tell me what's worth doing and what's too risky to start", "should_trigger": true, "note": "value, feasibility and risk tier" },
+    { "query": "Write our three-year AI strategy for the board", "should_trigger": false, "note": "belongs to ai-strategy-and-roadmap" },
+    { "query": "Should we build our own document extraction tool or buy one? I need a recommendation memo.", "should_trigger": false, "note": "belongs to decision-memo" },
+    { "query": "Compare these three AI vendors for our customer service use case", "should_trigger": false, "note": "belongs to ai-vendor-evaluation" },
+    { "query": "List the risks of the AI systems we already run and who owns each", "should_trigger": false, "note": "belongs to ai-risk-register" },
+    { "query": "Plan the pilot for our invoice-processing agent, including when it can go live", "should_trigger": false, "note": "belongs to ai-agent-rollout-plan" },
+    { "query": "Prioritise my product backlog for next sprint", "should_trigger": false, "note": "product backlog, not AI use cases; no skill in this repository" },
+    { "query": "Draft Q3 OKRs for the data team", "should_trigger": false, "note": "belongs to okr-and-operating-cadence" },
+    { "query": "Give me 20 ideas for how a logistics company could use AI", "should_trigger": false, "note": "idea generation, not prioritisation; no skill" },
+    { "query": "Is our CV screening tool high-risk under the EU AI Act?", "should_trigger": false, "note": "legal classification; refer to legal, no skill in this repository" },
+    { "query": "Write the business case for the one AI project the CEO already approved", "should_trigger": false, "note": "single decision record; belongs to decision-memo" }
+  ]
+}
